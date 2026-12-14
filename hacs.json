@@ -1,0 +1,6 @@
+{
+  "name": "UniFi Network (site ID fix)",
+  "content_in_root": false,
+  "filename": "unifi",
+  "homeassistant": "2026.9.0"
+}
